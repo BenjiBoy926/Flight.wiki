@@ -1,31 +1,91 @@
 canvas {
-	width: 500px;
-	height: 500px;
+	width: 300px;
+	height: 200px;
 	background-size: contain;
-	background: url(resources/jumpAnimation/frame1.png);
+	background-repeat: no-repeat;
 
 	-webkit-animation-iteration-count: infinite;
+	-webkit-animation-duration: 0.5s;
+
 	animation-iteration-count: infinite;
+	animation-duration: 0.5s;
 }
 
-h1 {
-	color: white;
+.jump {
+	-webkit-animation-name: jump;
+	animation-name: jump;
 }
 
-.jump-animation {
-	-webkit-animation-name: jump-animation;
-	-webkit-animation-duration: 7s;
-
-	animation-name: jump-animation;
-	animation-duration: 7s;
+.take-flight {
+	-webkit-animation-name: take-flight;
+	animation-name: take-flight;
 }
 
-@keyframes jump-animation {
-	0%		{ background: url(resources/jumpAnimation/frame1.png); }
-	14%		{ background: url(resources/jumpAnimation/frame2.png); }
-	28%		{ background: url(resources/jumpAnimation/frame3.png); }
-	42%		{ background: url(resources/jumpAnimation/frame4.png); }
-	56%		{ background: url(resources/jumpAnimation/frame5.png); }
-	80%		{ background: url(resources/jumpAnimation/frame6.png); }
-	100%	{ background: url(resources/jumpAnimation/frame7.png); }
+.dash {
+	-webkit-animation-name: dash;
+	-webkit-animation-duration: 2s;
+	animation-name: dash;
+	animation-duration: 2s;
+}
+
+@-webkit-keyframes jump {
+	0%	{ background: url(jumpAnimation/frame1.png); }
+	14%	{ background: url(jumpAnimation/frame2.png); }
+	28%	{ background: url(jumpAnimation/frame3.png); }
+	42%	{ background: url(jumpAnimation/frame4.png); }
+	60%	{ background: url(jumpAnimation/frame5.png); }
+	74%	{ background: url(jumpAnimation/frame6.png); }
+	88%	{ background: url(jumpAnimation/frame7.png); }
+}
+
+@keyframes jump {
+	0%	{ background: url(jumpAnimation/frame1.png); }
+	14%	{ background: url(jumpAnimation/frame2.png); }
+	28%	{ background: url(jumpAnimation/frame3.png); }
+	42%	{ background: url(jumpAnimation/frame4.png); }
+	60%	{ background: url(jumpAnimation/frame5.png); }
+	74%	{ background: url(jumpAnimation/frame6.png); }
+	88%	{ background: url(jumpAnimation/frame7.png); }
+}
+
+@-webkit-keyframes take-flight {
+	0%		{ background: url(takeFlightAnimation/frame1.png); }
+	10%		{ background: url(takeFlightAnimation/frame2.png); }
+	20%		{ background: url(takeFlightAnimation/frame3.png); }
+	30%		{ background: url(takeFlightAnimation/frame4.png); }
+	40%		{ background: url(takeFlightAnimation/frame5.png); }
+	60%		{ background: url(takeFlightAnimation/frame6.png); }
+	80%		{ background: url(takeFlightAnimation/frame7.png); }
+	100%	{ background: url(takeFlightAnimation/frame8.png); }
+}
+
+@keyframes take-flight {
+	0%		{ background: url(takeFlightAnimation/frame1.png); }
+	10%		{ background: url(takeFlightAnimation/frame2.png); }
+	20%		{ background: url(takeFlightAnimation/frame3.png); }
+	30%		{ background: url(takeFlightAnimation/frame4.png); }
+	40%		{ background: url(takeFlightAnimation/frame5.png); }
+	60%		{ background: url(takeFlightAnimation/frame6.png); }
+	80%		{ background: url(takeFlightAnimation/frame7.png); }
+	100%	{ background: url(takeFlightAnimation/frame8.png); }
+}
+
+@-webkit-keyframes dash {
+	0%		{ background: url(dashAnimation/frame1.png); }
+	45%		{ background: url(dashAnimation/frame2.png); }
+	90%		{ background: url(dashAnimation/frame3.png); }
+	91%		{ background: url(dashAnimation/frame4.png); }
+	92%		{ background: url(dashAnimation/frame5.png); }
+	95%		{ background: url(dashAnimation/frame6.png); }
+	100%	{ background: url(dashAnimation/frame7.png); }
+}
+
+@keyframes dash {
+	0%		{ background: url(dashAnimation/frame1.png); }
+	40%		{ background: url(dashAnimation/frame2.png); }
+	80%		{ background: url(dashAnimation/frame3.png); }
+	83%		{ background: url(dashAnimation/frame4.png); }
+	88%		{ background: url(dashAnimation/frame5.png); }
+	92%		{ background: url(dashAnimation/frame6.png); }
+	100%	{ background: url(dashAnimation/frame7.png); }
 }
