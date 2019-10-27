@@ -1,0 +1,1325 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.2 (5c3e80d, 2017-08-06)"
+   sodipodi:docname="art.svg"
+   inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame7.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96">
+  <defs
+     id="defs2">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect954"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect950"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect946"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect938"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect934"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect930"
+       is_visible="true"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="-278.30877"
+     inkscape:cy="404.17912"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer2"
+     showgrid="false"
+     inkscape:snap-global="true"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Player">
+    <g
+       id="g870"
+       transform="translate(22.017028,219.77787)"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         inkscape:transform-center-y="-3.0821204"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-x="-2.0077828e-006"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="0.26179939"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:r2="3.5589273"
+         sodipodi:r1="7.1178546"
+         sodipodi:cy="50.844765"
+         sodipodi:cx="-133.90202"
+         sodipodi:sides="3"
+         id="path855"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:type="star" />
+      <flowRoot
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         id="flowRoot857"
+         xml:space="preserve"><flowRegion
+           style="fill:#ffffff;fill-opacity:1"
+           id="flowRegion859"><rect
+             style="fill:#ffffff;fill-opacity:1"
+             y="187.11842"
+             x="-519.21838"
+             height="50.002552"
+             width="38.890873"
+             id="rect861" /></flowRegion><flowPara
+           id="flowPara863">P</flowPara></flowRoot>    </g>
+    <path
+       style="fill:#eeee04;fill-opacity:0.19191918;stroke:#fa0000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.2020202"
+       d="m -49.589031,278.88646 2.55134,-5.10268 -0.188989,4.91369 5.575149,-2.64583 -3.779763,4.15774 4.157739,0.66146 -6.236607,1.13392"
+       id="path1014"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1016"
+       d="m -58.07329,278.88646 -2.55134,-5.10268 0.188989,4.91369 -5.575149,-2.64583 3.779763,4.15774 -4.157739,0.66146 6.236607,1.13392"
+       style="fill:#eeee04;fill-opacity:0.19191918;stroke:#fa0000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.2020202" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot1018"
+       style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+       transform="matrix(0.39268657,0.24801674,-0.24801674,0.39268657,96.142977,267.32738)"><flowRegion
+         id="flowRegion1020"><rect
+           id="rect1022"
+           width="65"
+           height="35"
+           x="-253.57143"
+           y="166.09111" /></flowRegion><flowPara
+         id="flowPara1024">*thud</flowPara></flowRoot>    <g
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       transform="translate(20.885883,149.51515)"
+       id="g1036">
+      <path
+         sodipodi:type="star"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="path1026"
+         sodipodi:sides="3"
+         sodipodi:cx="-133.90202"
+         sodipodi:cy="50.844765"
+         sodipodi:r1="7.1178546"
+         sodipodi:r2="3.5589273"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:arg2="0.26179939"
+         inkscape:flatsided="false"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:transform-center-x="-2.0077828e-006"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-y="-3.0821204" />
+      <flowRoot
+         xml:space="preserve"
+         id="flowRoot1034"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"><flowRegion
+           id="flowRegion1030"
+           style="fill:#ffffff;fill-opacity:1"><rect
+             id="rect1028"
+             width="38.890873"
+             height="50.002552"
+             x="-519.21838"
+             y="187.11842"
+             style="fill:#ffffff;fill-opacity:1" /></flowRegion><flowPara
+           id="flowPara1032">P</flowPara></flowRoot>    </g>
+    <g
+       id="g1106"
+       transform="translate(20.005791,85.486251)"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         inkscape:transform-center-y="-3.0821204"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-x="-2.0077828e-006"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="0.26179939"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:r2="3.5589273"
+         sodipodi:r1="7.1178546"
+         sodipodi:cy="50.844765"
+         sodipodi:cx="-133.90202"
+         sodipodi:sides="3"
+         id="path1096"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:type="star" />
+      <flowRoot
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         id="flowRoot1104"
+         xml:space="preserve"><flowRegion
+           style="fill:#ffffff;fill-opacity:1"
+           id="flowRegion1100"><rect
+             style="fill:#ffffff;fill-opacity:1"
+             y="187.11842"
+             x="-519.21838"
+             height="50.002552"
+             width="38.890873"
+             id="rect1098" /></flowRegion><flowPara
+           id="flowPara1102">P</flowPara></flowRoot>    </g>
+    <g
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       transform="translate(19.220196,21.776048)"
+       id="g1176">
+      <path
+         sodipodi:type="star"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="path1166"
+         sodipodi:sides="3"
+         sodipodi:cx="-133.90202"
+         sodipodi:cy="50.844765"
+         sodipodi:r1="7.1178546"
+         sodipodi:r2="3.5589273"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:arg2="0.26179939"
+         inkscape:flatsided="false"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:transform-center-x="-2.0077828e-006"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-y="-3.0821204" />
+      <flowRoot
+         xml:space="preserve"
+         id="flowRoot1174"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"><flowRegion
+           id="flowRegion1170"
+           style="fill:#ffffff;fill-opacity:1"><rect
+             id="rect1168"
+             width="38.890873"
+             height="50.002552"
+             x="-519.21838"
+             y="187.11842"
+             style="fill:#ffffff;fill-opacity:1" /></flowRegion><flowPara
+           id="flowPara1172">P</flowPara></flowRoot>    </g>
+    <g
+       id="g1246"
+       transform="translate(18.936713,-36.923192)"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         inkscape:transform-center-y="-3.0821204"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-x="-2.0077828e-006"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="0.26179939"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:r2="3.5589273"
+         sodipodi:r1="7.1178546"
+         sodipodi:cy="50.844765"
+         sodipodi:cx="-133.90202"
+         sodipodi:sides="3"
+         id="path1236"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:type="star" />
+      <flowRoot
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         id="flowRoot1244"
+         xml:space="preserve"><flowRegion
+           style="fill:#ffffff;fill-opacity:1"
+           id="flowRegion1240"><rect
+             style="fill:#ffffff;fill-opacity:1"
+             y="187.11842"
+             x="-519.21838"
+             height="50.002552"
+             width="38.890873"
+             id="rect1238" /></flowRegion><flowPara
+           id="flowPara1242">P</flowPara></flowRoot>    </g>
+    <g
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       transform="translate(18.213188,-93.165582)"
+       id="g1316">
+      <path
+         sodipodi:type="star"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="path1306"
+         sodipodi:sides="3"
+         sodipodi:cx="-133.90202"
+         sodipodi:cy="50.844765"
+         sodipodi:r1="7.1178546"
+         sodipodi:r2="3.5589273"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:arg2="0.26179939"
+         inkscape:flatsided="false"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:transform-center-x="-2.0077828e-006"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-y="-3.0821204" />
+      <flowRoot
+         xml:space="preserve"
+         id="flowRoot1314"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"><flowRegion
+           id="flowRegion1310"
+           style="fill:#ffffff;fill-opacity:1"><rect
+             id="rect1308"
+             width="38.890873"
+             height="50.002552"
+             x="-519.21838"
+             y="187.11842"
+             style="fill:#ffffff;fill-opacity:1" /></flowRegion><flowPara
+           id="flowPara1312">P</flowPara></flowRoot>    </g>
+    <g
+       id="g1386"
+       transform="translate(19.878872,-145.3123)"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         inkscape:transform-center-y="-3.0821204"
+         transform="rotate(-45,-95.544354,-15.686037)"
+         inkscape:transform-center-x="-2.0077828e-006"
+         d="m -128.86894,45.811681 -1.59542,5.954202 -1.59543,5.954201 -4.35877,-4.358778 -4.35878,-4.358778 5.9542,-1.595423 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="0.26179939"
+         sodipodi:arg1="-0.78539816"
+         sodipodi:r2="3.5589273"
+         sodipodi:r1="7.1178546"
+         sodipodi:cy="50.844765"
+         sodipodi:cx="-133.90202"
+         sodipodi:sides="3"
+         id="path1376"
+         style="fill:#001efa;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:type="star" />
+      <flowRoot
+         transform="matrix(1.0330709,0,0,1.0330709,458.88217,-138.04994)"
+         style="font-style:normal;font-weight:normal;font-size:5.33333349px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
+         id="flowRoot1384"
+         xml:space="preserve"><flowRegion
+           style="fill:#ffffff;fill-opacity:1"
+           id="flowRegion1380"><rect
+             style="fill:#ffffff;fill-opacity:1"
+             y="187.11842"
+             x="-519.21838"
+             height="50.002552"
+             width="38.890873"
+             id="rect1378" /></flowRegion><flowPara
+           id="flowPara1382">P</flowPara></flowRoot>    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -60.269278,-30.004266 v 8.15172"
+       id="path1446"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -58.131122,-30.137901 v 8.15172"
+       id="path1448"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -55.458425,-30.137901 v 8.15172"
+       id="path1450"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1452"
+       d="m -59.468798,26.167617 0,13.821363"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1454"
+       d="m -57.330642,26.033982 0,13.821363"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1456"
+       d="m -54.657945,26.033982 0,13.821363"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -58.932931,134.63376 v -3.34087"
+       id="path1458"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -55.725697,134.7674 v -3.47451"
+       id="path1460"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -53.453905,134.63376 v -3.20723"
+       id="path1462"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1464"
+       d="m -58.176979,199.21071 0,-8.95353"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1466"
+       d="m -54.969745,199.34435 0,-9.08717"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1468"
+       d="m -52.697953,199.21071 0,-8.81989"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Rig"
+     style="display:inline">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -59.770156,281.81811 h -3.874254 v -19.46578 h 4.819195"
+       id="path981"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -63.64441,265.65962 h 4.535712"
+       id="path983"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -63.738906,271.42376 h 4.441222"
+       id="path985"
+       inkscape:connector-curvature="0" />
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1050"
+       d="m -61.373773,221.94974 h -3.874254 v -19.46578 h 4.819195"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1052"
+       d="m -65.248027,205.79125 h 4.535712"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1054"
+       d="m -65.342523,211.55539 h 4.441222"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -62.442851,163.68498 h -3.874254 V 144.2192 h 4.819195"
+       id="path1120"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -66.317105,147.52649 h 4.535712"
+       id="path1122"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -66.411601,153.29063 h 4.441222"
+       id="path1124"
+       inkscape:connector-curvature="0" />
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1190"
+       d="m -63.511929,103.28207 h -3.874254 V 83.816287 h 4.819195"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1192"
+       d="m -67.386183,87.123577 h 4.535712"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1194"
+       d="m -67.480679,92.887717 h 4.441222"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -63.511929,41.27554 h -3.874254 V 21.809757 h 4.819195"
+       id="path1260"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -67.386183,25.117047 h 4.535712"
+       id="path1262"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -67.480679,30.881187 h 4.441222"
+       id="path1264"
+       inkscape:connector-curvature="0" />
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1330"
+       d="m -64.046468,-20.73099 h -3.874254 v -19.465783 h 4.819195"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1332"
+       d="m -67.920722,-36.889483 h 4.535712"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path1334"
+       d="m -68.015218,-31.125343 h 4.441222"
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -61.908312,-83.272059 h -3.874254 v -19.465781 h 4.819195"
+       id="path1400"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -65.782566,-99.430552 h 4.535712"
+       id="path1402"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -65.877062,-93.666412 h 4.441222"
+       id="path1404"
+       inkscape:connector-curvature="0" />
+  </g>
+  <g
+     inkscape:label="Ground"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g891"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="translate(24.588796,219.16102)">
+      <rect
+         y="22.753109"
+         x="-115.72903"
+         height="51.931107"
+         width="78.389442"
+         id="rect815"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path817"
+         d="m -113.72318,62.738259 h 74.16729"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path819"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         id="path821"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path823"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         id="path825"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path827"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         id="path829"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path831"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         id="path833"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path837"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         id="path839"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path841"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         id="path843"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path845"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         id="path847"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path849"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path851"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path853"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </g>
+    <g
+       transform="translate(22.985179,159.29265)"
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       id="g1094">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect1056"
+         width="78.389442"
+         height="51.931107"
+         x="-115.72903"
+         y="22.753109" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -113.72318,62.738259 h 74.16729"
+         id="path1058"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         id="path1060"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1062"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         id="path1064"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1066"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         id="path1068"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1070"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         id="path1072"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1074"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         id="path1076"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1078"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         id="path1080"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1082"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         id="path1084"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1086"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         id="path1088"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         id="path1090"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         id="path1092"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1164"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="translate(21.916101,101.02789)">
+      <rect
+         y="22.753109"
+         x="-115.72903"
+         height="51.931107"
+         width="78.389442"
+         id="rect1126"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1128"
+         d="m -113.72318,62.738259 h 74.16729"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1130"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         id="path1132"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1134"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         id="path1136"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1138"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         id="path1140"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1142"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         id="path1144"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1146"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         id="path1148"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1150"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         id="path1152"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1154"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         id="path1156"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1158"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1160"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1162"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </g>
+    <g
+       transform="translate(20.847023,40.624977)"
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       id="g1234">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect1196"
+         width="78.389442"
+         height="51.931107"
+         x="-115.72903"
+         y="22.753109" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -113.72318,62.738259 h 74.16729"
+         id="path1198"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         id="path1200"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1202"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         id="path1204"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1206"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         id="path1208"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1210"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         id="path1212"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1214"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         id="path1216"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1218"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         id="path1220"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1222"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         id="path1224"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1226"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         id="path1228"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         id="path1230"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         id="path1232"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1304"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="translate(20.847023,-21.381553)">
+      <rect
+         y="22.753109"
+         x="-115.72903"
+         height="51.931107"
+         width="78.389442"
+         id="rect1266"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1268"
+         d="m -113.72318,62.738259 h 74.16729"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1270"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         id="path1272"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1274"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         id="path1276"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1278"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         id="path1280"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1282"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         id="path1284"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1286"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         id="path1288"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1290"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         id="path1292"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1294"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         id="path1296"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1298"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1300"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1302"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </g>
+    <g
+       transform="translate(20.312484,-83.388083)"
+       inkscape:export-ydpi="96"
+       inkscape:export-xdpi="96"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       id="g1374">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect1336"
+         width="78.389442"
+         height="51.931107"
+         x="-115.72903"
+         y="22.753109" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -113.72318,62.738259 h 74.16729"
+         id="path1338"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         id="path1340"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1342"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         id="path1344"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1346"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         id="path1348"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1350"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         id="path1352"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1354"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         id="path1356"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1358"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         id="path1360"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1362"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         id="path1364"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1366"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         id="path1368"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         id="path1370"
+         inkscape:connector-curvature="0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         id="path1372"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="g1444"
+       inkscape:export-filename="D:\Stuff\Game Design\Unity Projects and Designs\Flight\Flight.wiki\resources\jumpAnimation\frame6.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="translate(22.45064,-145.92915)">
+      <rect
+         y="22.753109"
+         x="-115.72903"
+         height="51.931107"
+         width="78.389442"
+         id="rect1406"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.98556149;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1408"
+         d="m -113.72318,62.738259 h 74.16729"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1410"
+         d="m -97.152472,64.47551 -7.617178,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -101.82969,64.47551 -7.61718,8.552624"
+         id="path1412"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1414"
+         d="m -106.64187,64.527978 -7.61718,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -92.476585,64.527978 -7.617185,8.552624"
+         id="path1416"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1418"
+         d="m -88.066638,64.394343 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -83.389421,64.394343 -7.617185,8.552624"
+         id="path1420"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1422"
+         d="m -78.177665,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -73.901353,64.394343 -7.617185,8.552624"
+         id="path1424"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1426"
+         d="m -69.090501,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -64.680554,64.127073 -7.617185,8.552624"
+         id="path1428"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1430"
+         d="m -60.003337,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -54.791581,63.993438 -7.617185,8.552624"
+         id="path1432"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1434"
+         d="m -50.515269,64.127073 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m -46.105322,64.394343 -7.617185,8.552624"
+         id="path1436"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1438"
+         d="m -41.428105,64.260708 -7.617185,8.552624"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1440"
+         d="m -111.05049,64.208241 -3.0736,3.741772"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1442"
+         d="m -39.02135,67.148206 -4.944486,5.61266"
+         style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </g>
+  </g>
+</svg>
