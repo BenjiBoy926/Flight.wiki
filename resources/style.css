@@ -2,9 +2,14 @@ canvas {
 	width: 500px;
 	height: 500px;
 	background-size: contain;
+	background: url(resources/jumpAnimation/frame1.png);
 
 	-webkit-animation-iteration-count: infinite;
 	animation-iteration-count: infinite;
+}
+
+h1 {
+	color: white;
 }
 
 .jump-animation {
@@ -16,11 +21,11 @@ canvas {
 }
 
 @keyframes jump-animation {
-	0%		{ background: url(resources/jumpAnimation/frame1.jpg); }
-	14%		{ background: url(resources/jumpAnimation/frame2.jpg); }
-	28%		{ background: url(resources/jumpAnimation/frame3.jpg); }
-	42%		{ background: url(resources/jumpAnimation/frame4.jpg); }
-	56%		{ background: url(resources/jumpAnimation/frame5.jpg); }
-	80%		{ background: url(resources/jumpAnimation/frame6.jpg); }
-	100%	{ background: url(resources/jumpAnimation/frame7.jpg); }
+	0%		{ background: url(resources/jumpAnimation/frame1.png); }
+	14%		{ background: url(resources/jumpAnimation/frame2.png); }
+	28%		{ background: url(resources/jumpAnimation/frame3.png); }
+	42%		{ background: url(resources/jumpAnimation/frame4.png); }
+	56%		{ background: url(resources/jumpAnimation/frame5.png); }
+	80%		{ background: url(resources/jumpAnimation/frame6.png); }
+	100%	{ background: url(resources/jumpAnimation/frame7.png); }
 }

@@ -1,8 +1,5 @@
-<html>
-<head>
-    <link href="resources/style.css" rel="stylesheet" type="text/css" />
-</head>
-<body>
-	<canvas class="jump-animation">anyone home?</canvas>
-</body>
-</html>
+
+<link href="resources/style.css" rel="stylesheet" type="text/css" />
+
+<h1>HELLO?!</h1>
+<canvas class="jump-animation"></canvas>
