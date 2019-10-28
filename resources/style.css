@@ -72,20 +72,32 @@ canvas {
 
 @-webkit-keyframes dash {
 	0%		{ background: url(dashAnimation/frame1.png); }
-	45%		{ background: url(dashAnimation/frame2.png); }
-	90%		{ background: url(dashAnimation/frame3.png); }
-	91%		{ background: url(dashAnimation/frame4.png); }
-	92%		{ background: url(dashAnimation/frame5.png); }
-	95%		{ background: url(dashAnimation/frame6.png); }
-	100%	{ background: url(dashAnimation/frame7.png); }
+	29%		{ background: url(dashAnimation/frame1.png); }
+
+	30%		{ background: url(dashAnimation/frame2.png); }
+	59%		{ background: url(dashAnimation/frame2.png); }
+
+	60%		{ background: url(dashAnimation/frame3.png); }
+	79%		{ background: url(dashAnimation/frame3.png); }
+
+	80%		{ background: url(dashAnimation/frame4.png); }
+	85%		{ background: url(dashAnimation/frame5.png); }
+	90%		{ background: url(dashAnimation/frame6.png); }
+	95%		{ background: url(dashAnimation/frame7.png); }
 }
 
 @keyframes dash {
 	0%		{ background: url(dashAnimation/frame1.png); }
-	40%		{ background: url(dashAnimation/frame2.png); }
-	80%		{ background: url(dashAnimation/frame3.png); }
-	83%		{ background: url(dashAnimation/frame4.png); }
-	88%		{ background: url(dashAnimation/frame5.png); }
-	92%		{ background: url(dashAnimation/frame6.png); }
-	100%	{ background: url(dashAnimation/frame7.png); }
+	29%		{ background: url(dashAnimation/frame1.png); }
+
+	30%		{ background: url(dashAnimation/frame2.png); }
+	59%		{ background: url(dashAnimation/frame2.png); }
+
+	60%		{ background: url(dashAnimation/frame3.png); }
+	79%		{ background: url(dashAnimation/frame3.png); }
+
+	80%		{ background: url(dashAnimation/frame4.png); }
+	85%		{ background: url(dashAnimation/frame5.png); }
+	90%		{ background: url(dashAnimation/frame6.png); }
+	95%		{ background: url(dashAnimation/frame7.png); }
 }
