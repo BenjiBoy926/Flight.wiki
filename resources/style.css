@@ -83,7 +83,7 @@ canvas {
 	80%		{ background: url(dashAnimation/frame4.png); }
 	85%		{ background: url(dashAnimation/frame5.png); }
 	90%		{ background: url(dashAnimation/frame6.png); }
-	95%		{ background: url(dashAnimation/frame7.png); }
+	100%	{ background: url(dashAnimation/frame7.png); }
 }
 
 @keyframes dash {
@@ -99,5 +99,5 @@ canvas {
 	80%		{ background: url(dashAnimation/frame4.png); }
 	85%		{ background: url(dashAnimation/frame5.png); }
 	90%		{ background: url(dashAnimation/frame6.png); }
-	95%		{ background: url(dashAnimation/frame7.png); }
+	100%	{ background: url(dashAnimation/frame7.png); }
 }
