@@ -28,6 +28,13 @@ canvas {
 	animation-duration: 2s;
 }
 
+.hover {
+	-webkit-animation-name: hover;
+	-webkit-animation-duration: 1s;
+	animation-name: hover;
+	animation-duration: 1s;
+}
+
 @-webkit-keyframes jump {
 	0%	{ background: url(jumpAnimation/frame1.png); }
 	14%	{ background: url(jumpAnimation/frame2.png); }
@@ -36,6 +43,7 @@ canvas {
 	60%	{ background: url(jumpAnimation/frame5.png); }
 	74%	{ background: url(jumpAnimation/frame6.png); }
 	88%	{ background: url(jumpAnimation/frame7.png); }
+	100%	{ background: url(jumpAnimation/frame7.png); }
 }
 
 @keyframes jump {
@@ -46,6 +54,7 @@ canvas {
 	60%	{ background: url(jumpAnimation/frame5.png); }
 	74%	{ background: url(jumpAnimation/frame6.png); }
 	88%	{ background: url(jumpAnimation/frame7.png); }
+	100%	{ background: url(jumpAnimation/frame7.png); }
 }
 
 @-webkit-keyframes take-flight {
@@ -100,4 +109,32 @@ canvas {
 	85%		{ background: url(dashAnimation/frame5.png); }
 	90%		{ background: url(dashAnimation/frame6.png); }
 	100%	{ background: url(dashAnimation/frame7.png); }
+}
+
+@-webkit-keyframes hover {
+	0%	{ background: url(hoverAnimation/frame1.png); }
+	13%	{ background: url(hoverAnimation/frame2.png); }
+	26%	{ background: url(hoverAnimation/frame3.png); }
+	39%	{ background: url(hoverAnimation/frame4.png); }
+	52%	{ background: url(hoverAnimation/frame5.png); }
+	65%	{ background: url(hoverAnimation/frame6.png); }
+	70%	{ background: url(hoverAnimation/frame7.png); }
+	75%	{ background: url(hoverAnimation/frame8.png); }
+	80%	{ background: url(hoverAnimation/frame9.png); }
+	85%	{ background: url(hoverAnimation/frame10.png); }
+	100%	{ background: url(hoverAnimation/frame10.png); }
+}
+
+@keyframes hover {
+	0%	{ background: url(hoverAnimation/frame1.png); }
+	13%	{ background: url(hoverAnimation/frame2.png); }
+	26%	{ background: url(hoverAnimation/frame3.png); }
+	39%	{ background: url(hoverAnimation/frame4.png); }
+	52%	{ background: url(hoverAnimation/frame5.png); }
+	65%	{ background: url(hoverAnimation/frame6.png); }
+	70%	{ background: url(hoverAnimation/frame7.png); }
+	75%	{ background: url(hoverAnimation/frame8.png); }
+	80%	{ background: url(hoverAnimation/frame9.png); }
+	85%	{ background: url(hoverAnimation/frame10.png); }
+	100%	{ background: url(hoverAnimation/frame10.png); }
 }
